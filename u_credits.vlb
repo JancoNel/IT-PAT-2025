@@ -1,0 +1,13 @@
+﻿[btn_github]
+Coordinates=103,10,75,58
+
+[red_credits]
+Coordinates=10,78,78,36
+
+[pnl_socials]
+Coordinates=188,10,79,58
+Visible=True
+
+[]
+Coordinates=10,10,83,58
+
